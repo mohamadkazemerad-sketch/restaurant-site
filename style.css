@@ -1,0 +1,85 @@
+body{
+    margin:0;
+    font-family:tahoma;
+    background:#111827;
+    color:white;
+}
+
+/* HEADER */
+header{
+    display:flex;
+    justify-content:space-between;
+    padding:20px;
+    background:#0f172a;
+}
+
+header a{
+    color:#38bdf8;
+    text-decoration:none;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:50px;
+}
+
+/* MENU */
+.menu{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.item{
+    background:#1f2937;
+    padding:20px;
+    width:200px;
+    border-radius:12px;
+    text-align:center;
+}
+
+button{
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    background:#38bdf8;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+/* BOX */
+.box{
+    position:fixed;
+    left:20px;
+    top:120px;
+    background:#1f2937;
+    padding:15px;
+    border-radius:12px;
+    width:220px;
+}
+
+.order{
+    top:350px;
+}
+
+input{
+    width:100%;
+    padding:8px;
+    margin:5px 0;
+    border-radius:6px;
+    border:none;
+}
+
+/* TELEGRAM */
+.tg{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#229ED9;
+    padding:15px;
+    border-radius:50px;
+    color:white;
+    text-decoration:none;
+}

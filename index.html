@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🍔 رستوران خوشمزه</h1>
+    <a href="#menu">منو</a>
+</header>
+
+<section class="hero">
+    <h2>طعم واقعی غذاهای خاص</h2>
+    <p>سفارش آنلاین سریع و راحت</p>
+</section>
+
+<section id="menu" class="menu">
+
+    <div class="item">
+        <h3>🍕 پیتزا</h3>
+        <p>120$</p>
+        <button onclick="add('پیتزا',120)">افزودن</button>
+    </div>
+
+    <div class="item">
+        <h3>🍔 برگر</h3>
+        <p>80$</p>
+        <button onclick="add('برگر',80)">افزودن</button>
+    </div>
+
+    <div class="item">
+        <h3>🥤 نوشیدنی</h3>
+        <p>20$</p>
+        <button onclick="add('نوشیدنی',20)">افزودن</button>
+    </div>
+
+</section>
+
+<!-- سفارش -->
+<div class="box">
+    <h3>🛒 سفارش شما</h3>
+    <div id="items"></div>
+    <p>جمع: $<span id="total">0</span></p>
+</div>
+
+<!-- فرم -->
+<div class="box order">
+    <h3>ثبت سفارش</h3>
+    <input id="name" placeholder="نام">
+    <input id="phone" placeholder="شماره">
+    <button onclick="send()">ارسال سفارش</button>
+</div>
+
+<a href="https://USERNAME.github.io/restaurant-site/" target="_blank">
+📩 تلگرام
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
